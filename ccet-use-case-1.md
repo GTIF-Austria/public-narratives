@@ -4,7 +4,7 @@ domain: Climate Change & Tourism
 provider: GeoVille,Austria Tourism
 ---
 
-# Climate Change Explorer for Tourism <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/d00b1ba0ec630812811f0fb37cd6df9f655fd8a8/assets/MichaelaLandauer/20260929121021-1790865830383.jpg" }-->
+# Climate Change Explorer for Tourism / Use Case 1 - Climate Indicators <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/d00b1ba0ec630812811f0fb37cd6df9f655fd8a8/assets/MichaelaLandauer/20260929121021-1790865830383.jpg" }-->
 ### Use Case 1 - Climate Indicators
 
 ## Overview
