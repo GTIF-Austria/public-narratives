@@ -4,7 +4,7 @@ domain: Climate Change & Tourism
 provider: GeoVille,Austria Tourism
 ---
 
-# Climate Change Explorer for Tourism <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/a119e16f897695fb696bb1d963ff901183c7332e/assets/MichaelaLandauer/CCETUC-2Climate-threats-1790866217063.jpg" }-->
+# Climate Change Explorer for Tourism / Use Case 2 - Climate Hazards <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/a119e16f897695fb696bb1d963ff901183c7332e/assets/MichaelaLandauer/CCETUC-2Climate-threats-1790866217063.jpg" }-->
 ### Use Case 2 - Climate Hazards
 
 ## Overview
