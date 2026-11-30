@@ -2,7 +2,7 @@
 cover-image: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Rust/Rust_DamBreaks_Comparison.JPG
 domain: Sustainable Cities
 tags: flooding, historical flood events, satellite data, validation, calibration, hydrodynamic modelling, digital twin, scenarify, HORA
-provider: TU Wien, VRVis
+provider: TU Wien GEO, VRVis
 ---
 
 # Validating Flood Scenarios from Space
