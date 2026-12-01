@@ -176,6 +176,3 @@ Center for Energy
 
 **AIT Austrian Institute of Technology GmbH**<br>
 <a href="www.ait.ac.at">www.ait.ac.at</a><br>
-
-
-
