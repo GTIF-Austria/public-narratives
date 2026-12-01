@@ -28,7 +28,7 @@ as in the 1961 - 1990 reference period.
 **Vulnerable groups** in particular suffer from persistently high temperatures and heat stress, with serious consequences for their health.    
 **Yet adaptation measures are often only effective locally, and resources are limited**.
 
-This raises a number of **pressing questions**, including:  
+This raises several **pressing questions**, including:  
 ›	Where are measures to reduce heat stress needed?    
 ›	Which population groups should be better protected/supported through targeted measures?   
 ›	Where is action most urgently needed?   
@@ -52,7 +52,7 @@ In recent years, **various studies analysing the urban climate and heat exposure
 #### 1. Flexibility & Timeliness
 ##### Heat ≠ Heat Risk
 While some people happily sit in the sun at 30°C, for others this already poses a health risk.
-**One-off, static maps** provide a solid basis, but can raise **further questions and call for additional analyses** that are not immediately available. **Updates** due to changed conditions (land use & development, population structure, etc.) or a variable spatial resolution are not possible.
+**One-off, static maps** provide a solid basis but can raise **further questions and call for additional analyses** that are not immediately available. **Updates** due to changed conditions (land use & development, population structure, etc.) or a variable spatial resolution are not possible.
 
 #### 2. Consistency
 Due to the **use of different input data, calculation methods or objectives**, related studies can show inconsistencies (in the degree of heat stress, the need for action, etc.) and lead to problems in decision-making and communication.
@@ -86,13 +86,6 @@ The methodology allows the heat risk maps to be recalculated whenever new or upd
 
 It also makes it possible to include **future spatial planning scenarios or demographic developments** and to anticipate future impacts. While open-source data form the basis, available city-specific data can enable higher quality.
 The heat risk maps thus make it possible to determine the **spatial distribution of heat risk** for a **defined population group, infrastructure, etc.** under **selected climatic conditions**.  
-
-**Examples: selection of possible heat hazards**:   
-›	Daily maximum air temperature > 25°C / 30°C / 35°C / 40°C   
-›	Daily minimum air temperature > 20°C    
-›	X consecutive days with a daily maximum air temperature > Y°C   
-›	under current or future climate conditions  
-›	... other climate indices   
 
 **Examples: definition of vulnerable groups**:  
 ›	Children and younger people (e.g. 0-19 years)   
