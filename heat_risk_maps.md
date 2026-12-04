@@ -104,8 +104,9 @@ Thanks to the flexible choice of data, heat risk can be calculated for a wide ra
 •	**Identifying locations with future risks**: Organisations and companies working with vulnerable groups can identify places with high or low, current and future heat risk, which is crucial for planning locations and operations.   
 
 ## Available services
-1. **Free version:** During project runtime, example forecasts are available for chosen part of Vienna. Long term strategy T.B.D.
-2. **Commercial version:** upon request, please contact [Jan Peters-Anders](mailto:jan.peters-anders@ait.ac.at)
+1. **Free version:** The heat exposure data shown on this site are a demonstration of potential applications and capabilities of the underlying Climatope Service of AIT.
+2. **Commercial version:** Please find the price for the baseline Climatope Service for your requested city on its site: https://cities.ait.ac.at/projects/klimatopservice (in the Price section)
+For further integration and usage possibilities of the Climatope Service contact [Theresa Fink](mailto:theresa.fink@ait.ac.at)
 
 ## Example Maps <!--{ as="eox-map" mode="tour" }-->
 
