@@ -105,7 +105,7 @@ Thanks to the flexible choice of data, heat risk can be calculated for a wide ra
 
 ## Available services
 1. **Free version:** The heat exposure data shown on this site are a demonstration of potential applications and capabilities of the underlying Climatope Service of AIT.
-2. **Commercial version:** Please find the price for the baseline Climatope Service for your requested city on its site: https://cities.ait.ac.at/projects/klimatopservice (in the Price section)
+2. **Commercial version:** Please find the price for the baseline Climatope Service for your requested city on its site: https://cities.ait.ac.at/projects/klimatopservice (in the Price section). 
 For further integration and usage possibilities of the Climatope Service contact [Theresa Fink](mailto:theresa.fink@ait.ac.at)
 
 ## Example Maps <!--{ as="eox-map" mode="tour" }-->
