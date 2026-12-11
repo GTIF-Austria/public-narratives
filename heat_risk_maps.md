@@ -76,7 +76,7 @@ This requires comprehensively compiling and linking data from different discipli
 
 Our heat risk algorithm combines **current satellite information**, such as building structure, degree of soil sealing or tree cover, with **population statistics** and high-resolution **climate data** tailored to Austria. 
 
-<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/768aa54889a1280bea9b046f6ba49a537f7a24fd/assets/aakozlowska/processdiagram-1795020460234.png" style="display: block; margin: 0 auto; width: 80%; height: auto;"/>
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/56f09c9bb378b4c4c198cc84fe252aeece4b68b6/assets/aakozlowska/processdiagram-1796910227888.png" style="display: block; margin: 0 auto; width: 80%; height: auto;"/>
 
 The hazard layer describes how often nights stay warm. It is based on the number of **tropical nights per year** (minimum temperature of at least 20 °C). Climate projections for Austria were downscaled to the city scale using the climate analysis map of the Vienna Urban Climate Analysis, which shows how buildings, sealed surfaces and green spaces influence local night-time cooling. The result is a series of high-resolution heat maps for Vienna from **2020 to 2090** in ten-year steps.
 
@@ -176,4 +176,4 @@ Digital Resilient Cities<br>
 Center for Energy
 
 **AIT Austrian Institute of Technology GmbH**<br>
-<a href="www.ait.ac.at">www.ait.ac.at</a><br>
+<a href="www.ait.ac.at">www.ait.ac.at</a><br>![processdiagram.png](https://raw.githubusercontent.com/GTIF-Austria/public-narratives/76e6bae65b1632a8ea3b330e3f3e44dc299c7fdd/assets/aakozlowska/processdiagram-1796910199785.png)
