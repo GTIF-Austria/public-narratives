@@ -1,5 +1,5 @@
 ---
-cover-image: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Rust/Rust_DamBreaks_Comparison.JPG
+cover-image: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Rust/Rust_DamBreaks_Comparison.JPG
 domain: Sustainable Cities
 tags: flooding, historical flood events, satellite data, validation, calibration, hydrodynamic modelling, digital twin, scenarify, HORA
 provider: TU Wien GEO, VRVis
@@ -35,7 +35,7 @@ Setting up a flood model from scratch – terrain, buildings, rivers, flood defe
 
 ## From hypothetical to historical floods
 
-Hydrotwins like these are often used to explore floods that could happen: scenarios of a given return period, so-called design floods – for example, a flood statistically expected once every 100 or 300 years, as shown in flood hazard maps – or other "what if?" situations, such as the extreme flood in our [flood evacuation narrative](flood-evacuation.md). Such scenarios are valuable for planning, but they cannot be compared with reality, because they never happened.
+Hydrotwins like these are often used to explore floods that could happen: scenarios of a given return period, so-called design floods – for example, a flood statistically expected once every 100 or 300 years, as shown in flood hazard maps – or other "what if?" situations, such as the extreme flood in our [flood evacuation narrative](https://gtif-austria.info/narratives/flood-evacuation). Such scenarios are valuable for planning, but they cannot be compared with reality, because they never happened.
 
 For this work, we therefore simulate floods that did happen. River gauges record water levels and, from these, discharge – the volume of water passing per second. Where gauges exist upstream and downstream of the study area, their time series determine how much water flows into the model and how the flood wave rises and falls, so that the simulation follows the main course of the real event. Water that reaches the river within the study area, from tributaries or local rain, is not captured in this way (see the Kyll example below). Where no suitable gauge records are available, the inflow can be estimated from other sources, such as published discharge figures for the event, and rain falling on the study area can be added as an approximate value (see the Rust im Tullnerfeld example below). In this way, the scenario is set up for the historical flood with comparatively little effort. The model parameters themselves, above all the roughness of the river bed and the surrounding terrain, keep the default settings that the hydrotwins use for their design-flood scenarios. Adjusting them to one specific event would be a full calibration, which remains a task for dedicated studies (see below).
 
@@ -69,7 +69,7 @@ The following table provides an overview of the 3 use cases handled within the P
 
 ### Rust im Tullnerfeld, Austria – September 2024
 
-In mid-September 2024, heavy rainfall caused severe flooding in Lower Austria. Along the lower Perschling, the dams broke in several places – one of them at Moosbierbaum, just downstream of Rust im Tullnerfeld – and Rust, in the municipality of Michelhausen, was largely flooded and evacuated ([Wasserverband Perschling Unterlauf, 2024][ref-perschling]; [ORF, 2024][ref-rust-evacuation]). At the Atzenbrugg gauge, the Perschling peaked on 15 September at about 296 m³/s (provisional value), slightly above the discharge statistically expected once every 300 years – the same return period as the hypothetical flood in our [flood evacuation narrative](flood-evacuation.md) ([Wasserverband Perschling Unterlauf, 2024][ref-perschling]). The study area covers about 6.7 × 8.3 km (around 55 km²) between the Perschling and the Danube.
+In mid-September 2024, heavy rainfall caused severe flooding in Lower Austria. Along the lower Perschling, the dams broke in several places – one of them at Moosbierbaum, just downstream of Rust im Tullnerfeld – and Rust, in the municipality of Michelhausen, was largely flooded and evacuated ([Wasserverband Perschling Unterlauf, 2024][ref-perschling]; [ORF, 2024][ref-rust-evacuation]). At the Atzenbrugg gauge, the Perschling peaked on 15 September at about 296 m³/s (provisional value), slightly above the discharge statistically expected once every 300 years – the same return period as the hypothetical flood in our [flood evacuation narrative](https://gtif-austria.info/narratives/flood-evacuation) ([Wasserverband Perschling Unterlauf, 2024][ref-perschling]). The study area covers about 6.7 × 8.3 km (around 55 km²) between the Perschling and the Danube.
 
 Unlike the two scenarios in Rhineland-Palatinate, this scenario is not driven by complete gauge time series. Instead, the inflow was set from published discharge figures for the Perschling and the Danube, which correspond roughly to the peak values of the event, and the rain falling on the study area is included as a rough approximation over the period of the event. The receding flood wave is therefore not reproduced exactly, and in the later stages the simulation is likely to carry more water than the real event did. These input data are less complete, but they capture the magnitude of the event – and the satellite flood map provides an independent check of the resulting flood pattern. It was taken on 16 September, about a day after the peak at Atzenbrugg, during the receding phase of the flood. 
 
@@ -149,7 +149,7 @@ This demonstration is a research proof of concept: its results depend on the inp
 
 Simulating historical floods in existing hydrotwins and comparing them with satellite flood maps provides a fast and cost-effective way to check new scenarios against an independent observation of the real event. In the three examples, the simulated floods reproduce the overall behaviour of the historical events, and differences point to places where a closer look is worthwhile – at Rust im Tullnerfeld, they led to the breached dams along the Perschling; on the Kyll, they showed that water from tributaries and local rain was missing. In built-up areas such as Kleinschönbichl and Wittlich, the satellite maps remain patchy while the simulation shows the flooding in detail – a difference that underlines the need to improve the sensitivity of the currently used mapping approach in such areas.
 
-For municipalities and planners, this means that new scenarios can be checked against reality early on, before more effort is invested in them. This makes the approach particularly useful for smaller projects and everyday scenarios, where a full calibration would not be justified. Scenarios checked in this way can then serve as a basis for further applications – for example, for simulating evacuations, as shown in our [flood evacuation narrative](flood-evacuation.md). And where a scenario is used for important decisions, this first-pass validation provides a solid starting point and helps focus more detailed studies on the places where they matter most. Looking ahead, if satellite flood maps are processed routinely and robust quality is ensured, a service could match a project area and period automatically to an already mapped flood event, making such a check available with very little effort.
+For municipalities and planners, this means that new scenarios can be checked against reality early on, before more effort is invested in them. This makes the approach particularly useful for smaller projects and everyday scenarios, where a full calibration would not be justified. Scenarios checked in this way can then serve as a basis for further applications – for example, for simulating evacuations, as shown in our [flood evacuation narrative](https://gtif-austria.info/narratives/flood-evacuation). And where a scenario is used for important decisions, this first-pass validation provides a solid starting point and helps focus more detailed studies on the places where they matter most. Looking ahead, if satellite flood maps are processed routinely and robust quality is ensured, a service could match a project area and period automatically to an already mapped flood event, making such a check available with very little effort.
 
 ## References
 
@@ -168,15 +168,15 @@ For municipalities and planners, this means that new scenarios can be checked ag
 - Wasserverband Perschling Unterlauf. (2024, October 7). *Hochwasser NÖ 2024: Ereignisdokumentation Hochwasser Sept. (12.9. bis 17.9.2024), Perschling Unterlauf, Fl-km 0,000 bis 16,547* [Flood Lower Austria 2024: Event documentation of the September flood (12–17 September 2024), lower Perschling, river km 0.000 to 16.547] [Presentation slides, association meeting of 7 October 2024]. Retrieved 5 November 2026, from [https://atzenbrugg.at/gemeinden/user/32104/dokumente/1_Praesentation_Perschling_Verbandssitzung_2024_10_06.pdf][ref-perschling]
 - Roth, F., Tupas, M. E., Bauer-Marschallinger, B., Schramm, M., & Wagner, W. (2026). Performance of dual-polarization Sentinel-1 flood monitoring in Austria. *PFG–Journal of Photogrammetry, Remote Sensing and Geoinformation Science*, 1-22. doi:10.1007/s41064-026-00417-7
 
-[overview-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/flood-validation-overview.png
-[rust-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Rust/Rust_DamBreaks_Comparison.JPG
-[rust-kleinschoenbichl-map]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Rust/Kleinschoenbichl_1_nodrone.jpg
-[kyll-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Kyll/Kyll.JPG
-[kyll-downstream-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Kyll/Kyll_downstream_lack_of_rain_and_side_rivers.JPG
-[lieser-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Lieser/Lieser.JPG
-[lieser-downstream-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Lieser/Lieser_downstream_additional_inflows.JPG
-[wittlich-sim-bridge-approach]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Lieser/Wittlich_Flood_comparison_8_nodrone.jpg
-[wittlich-sim-bridge]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Lieser/Wittlich_Flood_comparison_9_nodrone.jpg
+[overview-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/flood-validation-overview.png
+[rust-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Rust/Rust_DamBreaks_Comparison.JPG
+[rust-kleinschoenbichl-map]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Rust/Kleinschoenbichl_1_nodrone.jpg
+[kyll-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Kyll/Kyll.JPG
+[kyll-downstream-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Kyll/Kyll_downstream_lack_of_rain_and_side_rivers.JPG
+[lieser-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Lieser/Lieser.JPG
+[lieser-downstream-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Lieser/Lieser_downstream_additional_inflows.JPG
+[wittlich-sim-bridge-approach]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Lieser/Wittlich_Flood_comparison_8_nodrone.jpg
+[wittlich-sim-bridge]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-validation/Lieser/Wittlich_Flood_comparison_9_nodrone.jpg
 [ref-ipcc]: https://doi.org/10.1017/9781009157896.001
 [ref-climate]: https://doi.org/10.1553/aar2-ch7
 [ref-rust-evacuation]: https://noe.orf.at/stories/3273454/
@@ -198,9 +198,9 @@ For municipalities and planners, this means that new scenarios can be checked ag
 This narrative presents a research demonstrator developed within the **POPSICLE project** ([VRVis, n.d.-b][ref-popsicle]) by dwh GmbH, TU Wien and VRVis. The work described here was carried out by TU Wien and VRVis.
 
 <p>
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_dwh.png" alt="dwh GmbH logo" height="56" style="margin: 0 32px 12px 0;">
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_tuwien.png" alt="TU Wien logo" height="56" style="margin: 0 32px 12px 0;">
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_vrvis.png" alt="VRVis logo" height="56" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_dwh.png" alt="dwh GmbH logo" height="56" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_tuwien.png" alt="TU Wien logo" height="56" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_vrvis.png" alt="VRVis logo" height="56" style="margin: 0 32px 12px 0;">
 </p>
 
 The Austrian Federal Ministry of Innovation, Mobility and Infrastructure (BMIMI, formerly BMK) supports POPSICLE through the *Digital Twin Austria 2023* call under its *Digitaler Zwilling Österreich* programme.
@@ -208,8 +208,8 @@ The Austrian Federal Ministry of Innovation, Mobility and Infrastructure (BMIMI,
 FFG is the central national funding organization and strengthens Austria's innovative power. POPSICLE (FFG-Project number 918405) is funded by FFG. [www.ffg.at](http://www.ffg.at)
 
 <p>
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/BMIMI_Logo_srgb.png" alt="Austrian Federal Ministry of Innovation, Mobility and Infrastructure (BMIMI) logo" height="72" style="margin: 0 32px 12px 0;">
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_ffg.png" alt="FFG Austrian Research Promotion Agency logo" height="80" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/BMIMI_Logo_srgb.png" alt="Austrian Federal Ministry of Innovation, Mobility and Infrastructure (BMIMI) logo" height="72" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_ffg.png" alt="FFG Austrian Research Promotion Agency logo" height="80" style="margin: 0 32px 12px 0;">
 </p>
 
 Contact: office@dwh.at
