@@ -1,5 +1,5 @@
 ---
-cover-image: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/population_all_residents.png
+cover-image: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/population_all_residents.png
 domain: Sustainable Cities
 tags: flooding, evacuation, climate adaptation, traffic simulation, synthetic population, GEPOC, scenarify, SUMO
 provider: dwh,TU Wien GEO,VRVis
@@ -41,7 +41,7 @@ To estimate the number of cars, we apply the passenger-car ownership rate of the
 
 The flood information comes from **scenarify**, VRVis's web-based platform for hydrodynamic simulation, 3D visualisation and decision support ([VRVis, n.d.-c][ref-scenarify-product]). Its hydrodynamic model computes how water spreads across the terrain by solving the shallow water equations on a regular grid ([VRVis, n.d.-a][ref-scenarify-model]).
 
-In [Validating Flood Scenarios from Space](flood-validation.md), we show how satellite-derived flood maps can be used to validate simulations of historical floods.
+In [Validating Flood Scenarios from Space](https://gtif-austria.info/narratives/flood-validation), we show how satellite-derived flood maps can be used to validate simulations of historical floods.
 
 For this study, we use a scenarify flood scenario for Sachsenburg, computed on a 1 m grid and covering about 3.4 × 2.3 km. We take three hours of the scenario and, for every minute, transfer the maximum water depth reached so far ([VRVis, n.d.-b][ref-scenarify]) to 10 m sections of the roads. From a depth of 10 cm, a road section closes to new traffic. If the water depth is below 10 cm, cars can still enter the street, but at a maximum speed of 5 km/h.
 
@@ -53,13 +53,13 @@ Agents know the road network and where the exits are. They discover road closure
 
 The first video shows a simulation run with a two-hour departure window. 1,217 cars are scheduled to leave home at random times spread evenly over the first two hours, each heading for one of nine exits.
 
-<video src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_overview.mp4" poster="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_video_still_0130.png" controls></video>
+<video src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_overview.mp4" poster="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_video_still_0130.png" controls></video>
 
 *Video 1. This video shows a two-hour departure run. Red roads are flooded and closed to new traffic. Light blue roads show shallow water.*
 
 To view the traffic and flooding together in 3D, we import the SUMO simulation results back into scenarify. The second video shows the simulated vehicles reacting to the floods in scenarify.
 
-<video src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_scenarify.mp4" poster="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_scenarify_still.jpg" controls preload="metadata"></video>
+<video src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_scenarify.mp4" poster="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_scenarify_still.jpg" controls preload="metadata"></video>
 
 *Video 2. SUMO vehicle movements visualised together with scenarify's flood simulation.*
 
@@ -116,10 +116,10 @@ Scenario results like these let a municipality examine an evacuation before an e
 - VRVis. (n.d.-b). *Results*. scenarify documentation. Retrieved 22 October 2026, from [https://scenarify.vrvis.at/help/modelDescription/results.html][ref-scenarify]
 - VRVis. (n.d.-c). *scenarify®* [Product page]. Retrieved 22 October 2026, from [https://www.vrvis.at/en/products-solutions/products-licenses/scenarify][ref-scenarify-product]
 
-[overview-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/flood-evacuation-overview.png
-[population-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/population_all_residents.png
-[results-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_success_by_window.png
-[home-failure-image]: https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/home_area_failures.png
+[overview-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/flood-evacuation-overview.png
+[population-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/population_all_residents.png
+[results-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/evacuation_success_by_window.png
+[home-failure-image]: https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/flood-evacuation/home_area_failures.png
 [ref-gepoc-2018]: https://doi.org/10.1109/WSC.2018.8632170
 [ref-gepoc]: https://doi.org/10.48550/arXiv.2510.20840
 [ref-gepoc-params]: https://doi.org/10.48550/arXiv.2511.00048
@@ -142,9 +142,9 @@ Scenario results like these let a municipality examine an evacuation before an e
 This narrative presents a research demonstrator developed within the **POPSICLE project** by dwh GmbH, TU Wien and VRVis.
 
 <p>
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_dwh.png" alt="dwh GmbH logo" height="56" style="margin: 0 32px 12px 0;">
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_tuwien.png" alt="TU Wien logo" height="56" style="margin: 0 32px 12px 0;">
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_vrvis.png" alt="VRVis logo" height="56" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_dwh.png" alt="dwh GmbH logo" height="56" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_tuwien.png" alt="TU Wien logo" height="56" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_vrvis.png" alt="VRVis logo" height="56" style="margin: 0 32px 12px 0;">
 </p>
 
 The Austrian Federal Ministry of Innovation, Mobility and Infrastructure (BMIMI, formerly BMK) supports POPSICLE through the *Digital Twin Austria 2023* call under its *Digitaler Zwilling Österreich* programme.
@@ -152,8 +152,8 @@ The Austrian Federal Ministry of Innovation, Mobility and Infrastructure (BMIMI,
 FFG is the central national funding organization and strengthens Austria's innovative power. POPSICLE (FFG-Project number 918405) is funded by FFG. [www.ffg.at](http://www.ffg.at)
 
 <p>
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/BMIMI_Logo_srgb.png" alt="Austrian Federal Ministry of Innovation, Mobility and Infrastructure (BMIMI) logo" height="72" style="margin: 0 32px 12px 0;">
-<img src="https://raw.githubusercontent.com/maximilianvie/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_ffg.png" alt="FFG Austrian Research Promotion Agency logo" height="80" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/BMIMI_Logo_srgb.png" alt="Austrian Federal Ministry of Innovation, Mobility and Infrastructure (BMIMI) logo" height="72" style="margin: 0 32px 12px 0;">
+<img src="https://raw.githubusercontent.com/GTIF-Austria/public-narratives/refs/heads/main/assets/flood_narratives/logos/logo_ffg.png" alt="FFG Austrian Research Promotion Agency logo" height="80" style="margin: 0 32px 12px 0;">
 </p>
 
 Contact: office@dwh.at
